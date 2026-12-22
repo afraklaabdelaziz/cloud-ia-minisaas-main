@@ -1,0 +1,14 @@
+# Dependances du portail CLIA et de ses modules ML/FinOps.
+# ONNX Runtime n'est pas requis par le benchmark INT8 actuellement fourni.
+fastapi>=0.115.12,<1
+starlette>=0.46.2,<1
+uvicorn>=0.34.2,<1
+PyJWT[crypto]>=2.10.1,<3
+cryptography>=44.0.2,<46
+pydantic>=2.10.6,<3
+numpy>=2.0,<3
+pandas>=2.2,<3
+scipy>=1.14,<2
+scikit-learn>=1.5,<2
+jsonschema>=4.23,<5
+PyYAML>=6,<7
